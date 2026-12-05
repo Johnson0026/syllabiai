@@ -1,0 +1,7 @@
+# Extra packages only needed to rebuild the corpus (python ingest/build_corpus.py)
+-r requirements.txt
+pdfplumber==0.11.11
+pypdf==7.2.0
+httpx==0.29.0
+trafilatura==2.4.0
+beautifulsoup4==4.15.0

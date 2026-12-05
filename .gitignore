@@ -1,0 +1,8 @@
+.groq_api_key
+.env
+.venv/
+__pycache__/
+*.pyc
+.vercel
+data/raw/
+.DS_Store

@@ -1,0 +1,852 @@
+{
+  "version": "v1-2026-12-02",
+  "intro": "Start with the five free references below, which are the official online references in the syllabus, then use the session-wise links in each module for exam revision. Every link here is free to read.",
+  "modules": {
+    "Module I": {
+      "title": "LLM foundations and prompt engineering",
+      "overview": "For the exam, be able to explain how a transformer works, how text becomes tokens and embeddings, how models are trained and adapted, and how prompts and sampling settings change output."
+    },
+    "Module II": {
+      "title": "Retrieval-Augmented Generation",
+      "overview": "This is the heaviest module. Learn the two-stage pipeline (index, then retrieve and generate), the trade-offs in chunk size and overlap, and how to measure and diagnose a weak pipeline."
+    },
+    "Module III": {
+      "title": "Agentic AI",
+      "overview": "Know the difference between a chatbot, a workflow and an agent, how the ReAct loop and tool calling work, and how memory, planning, multi-agent patterns, MCP and tracing fit together."
+    },
+    "Module IV": {
+      "title": "Security, guardrails and responsible AI",
+      "overview": "Learn the OWASP LLM Top 10 by name, tell direct from indirect prompt injection, and be able to pair each risk with a mitigation such as input and output filtering, permission limits or human approval."
+    }
+  },
+  "sessions": [
+    {
+      "module": "Module I",
+      "module_title": "LLM foundations and prompt engineering",
+      "session": "1",
+      "topic": "Generative AI, NLP to LLMs, limits",
+      "study_from": "NLP and LLMs, Transformers: what can they do?, Bias and limitations, NVIDIA generative AI glossary",
+      "links": [
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/2",
+          "anchor": "NLP and LLMs"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/3",
+          "anchor": "Transformers: what can they do?"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/3",
+          "anchor": "Transformers: what can they do?"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/9",
+          "anchor": "Bias and limitations"
+        },
+        {
+          "url": "https://www.nvidia.com/en-us/glossary/generative-ai/",
+          "anchor": "NVIDIA generative AI glossary"
+        },
+        {
+          "url": "https://www.nvidia.com/en-us/glossary/generative-ai/",
+          "anchor": "NVIDIA generative AI glossary"
+        }
+      ]
+    },
+    {
+      "module": "Module I",
+      "module_title": "LLM foundations and prompt engineering",
+      "session": "2",
+      "topic": "Transformers, tokenization, embeddings",
+      "study_from": "How do Transformers work?, Transformer architectures, Attention Is All You Need, Jurafsky and Martin, Speech and Language Processing",
+      "links": [
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/4",
+          "anchor": "How do Transformers work?"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/6",
+          "anchor": "Transformer architectures"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/6",
+          "anchor": "Transformer architectures"
+        },
+        {
+          "url": "https://arxiv.org/abs/1706.03762",
+          "anchor": "Attention Is All You Need"
+        },
+        {
+          "url": "https://web.stanford.edu/~jurafsky/slp3/",
+          "anchor": "Jurafsky and Martin, Speech and Language Processing"
+        },
+        {
+          "url": "https://web.stanford.edu/~jurafsky/slp3/",
+          "anchor": "Jurafsky and Martin, Speech and Language Processing"
+        }
+      ]
+    },
+    {
+      "module": "Module I",
+      "module_title": "LLM foundations and prompt engineering",
+      "session": "3",
+      "topic": "Training lifecycle, RLHF, LoRA",
+      "study_from": "RLHF illustrated (Hugging Face blog), LoRA paper, Fine-tune LLMs, chapter 11",
+      "links": [
+        {
+          "url": "https://huggingface.co/blog/rlhf",
+          "anchor": "RLHF illustrated (Hugging Face blog)"
+        },
+        {
+          "url": "https://arxiv.org/abs/2106.09685",
+          "anchor": "LoRA paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2106.09685",
+          "anchor": "LoRA paper"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter11/1",
+          "anchor": "Fine-tune LLMs, chapter 11"
+        }
+      ]
+    },
+    {
+      "module": "Module I",
+      "module_title": "LLM foundations and prompt engineering",
+      "session": "4",
+      "topic": "LLM APIs, open models, sampling",
+      "study_from": "Inference with LLMs, Using Transformers, chapter 2, Ollama quickstart",
+      "links": [
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter1/8",
+          "anchor": "Inference with LLMs"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter2/1",
+          "anchor": "Using Transformers, chapter 2"
+        },
+        {
+          "url": "https://huggingface.co/learn/llm-course/chapter2/1",
+          "anchor": "Using Transformers, chapter 2"
+        },
+        {
+          "url": "https://docs.ollama.com/quickstart",
+          "anchor": "Ollama quickstart"
+        }
+      ]
+    },
+    {
+      "module": "Module I",
+      "module_title": "LLM foundations and prompt engineering",
+      "session": "5",
+      "topic": "Prompt engineering",
+      "study_from": "Prompt Engineering Guide, OpenAI prompt engineering guide, NVIDIA: prompt engineering and P-tuning",
+      "links": [
+        {
+          "url": "https://www.promptingguide.ai/",
+          "anchor": "Prompt Engineering Guide"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+          "anchor": "OpenAI prompt engineering guide"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+          "anchor": "OpenAI prompt engineering guide"
+        },
+        {
+          "url": "https://developer.nvidia.com/blog/an-introduction-to-large-language-models-prompt-engineering-and-p-tuning/",
+          "anchor": "NVIDIA: prompt engineering and P-tuning"
+        },
+        {
+          "url": "https://developer.nvidia.com/blog/an-introduction-to-large-language-models-prompt-engineering-and-p-tuning/",
+          "anchor": "NVIDIA: prompt engineering and P-tuning"
+        }
+      ]
+    },
+    {
+      "module": "Module I",
+      "module_title": "LLM foundations and prompt engineering",
+      "session": "6",
+      "topic": "Lab review and quiz",
+      "study_from": "Revise the pages above and re-run your tokenizer and embedding-similarity notebooks",
+      "links": []
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "7",
+      "topic": "RAG architecture, naive vs advanced RAG",
+      "study_from": "Lewis et al., the original RAG paper, NVIDIA: What is RAG?, LlamaIndex: Building a RAG pipeline",
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2005.11401",
+          "anchor": "Lewis et al., the original RAG paper"
+        },
+        {
+          "url": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/",
+          "anchor": "NVIDIA: What is RAG?"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/",
+          "anchor": "LlamaIndex: Building a RAG pipeline"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/",
+          "anchor": "LlamaIndex: Building a RAG pipeline"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "8",
+      "topic": "Ingestion and chunking",
+      "study_from": "LlamaIndex: Loading data, Pinecone: Chunking strategies, LangChain RAG tutorial (recursive splitting, 1,000 characters with 200 overlap)",
+      "links": [
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/loading/",
+          "anchor": "LlamaIndex: Loading data"
+        },
+        {
+          "url": "https://www.pinecone.io/learn/chunking-strategies",
+          "anchor": "Pinecone: Chunking strategies"
+        },
+        {
+          "url": "https://www.pinecone.io/learn/chunking-strategies",
+          "anchor": "Pinecone: Chunking strategies"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langchain/rag",
+          "anchor": "LangChain RAG tutorial (recursive splitting, 1,000 characters with 200 overlap)"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langchain/rag",
+          "anchor": "LangChain RAG tutorial (recursive splitting, 1,000 characters with 200 overlap)"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langchain/rag",
+          "anchor": "LangChain RAG tutorial (recursive splitting, 1,000 characters with 200 overlap)"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "9",
+      "topic": "Embeddings and vector databases",
+      "study_from": "Chroma: Getting started, Milvus overview, LlamaIndex: Indexing and Storing, HNSW paper",
+      "links": [
+        {
+          "url": "https://docs.trychroma.com/docs/overview/getting-started",
+          "anchor": "Chroma: Getting started"
+        },
+        {
+          "url": "https://milvus.io/docs/overview.md",
+          "anchor": "Milvus overview"
+        },
+        {
+          "url": "https://milvus.io/docs/overview.md",
+          "anchor": "Milvus overview"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/indexing/",
+          "anchor": "LlamaIndex: Indexing"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/storing/",
+          "anchor": "Storing"
+        },
+        {
+          "url": "https://arxiv.org/abs/1603.09320",
+          "anchor": "HNSW paper"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "10",
+      "topic": "Dense, sparse and hybrid retrieval, reranking",
+      "study_from": "Sentence-Transformers: Retrieve and re- rank, LangChain: Retrieval, LlamaIndex: Querying",
+      "links": [
+        {
+          "url": "https://www.sbert.net/examples/sparse_encoder/applications/retrieve_rerank",
+          "anchor": "Sentence-Transformers: Retrieve and re-rank"
+        },
+        {
+          "url": "https://www.sbert.net/examples/sparse_encoder/applications/retrieve_rerank",
+          "anchor": "Sentence-Transformers: Retrieve and re-rank"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langchain/retrieval",
+          "anchor": "LangChain: Retrieval"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/querying/",
+          "anchor": "LlamaIndex: Querying"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/understanding/rag/querying/",
+          "anchor": "LlamaIndex: Querying"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "11",
+      "topic": "RAG evaluation and failure analysis (CO5)",
+      "study_from": "Ragas documentation, Ragas metrics reference: faithfulness, answer relevancy, context precision, context recall",
+      "links": [
+        {
+          "url": "https://docs.ragas.io/",
+          "anchor": "Ragas documentation"
+        },
+        {
+          "url": "https://docs.ragas.io/en/stable/references/metrics.html",
+          "anchor": "Ragas metrics reference: faithfulness, answer relevancy, context precision, context recall"
+        },
+        {
+          "url": "https://docs.ragas.io/en/stable/references/metrics.html",
+          "anchor": "Ragas metrics reference: faithfulness, answer relevancy, context precision, context recall"
+        },
+        {
+          "url": "https://docs.ragas.io/en/stable/references/metrics.html",
+          "anchor": "Ragas metrics reference: faithfulness, answer relevancy, context precision, context recall"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "12",
+      "topic": "Orchestration, prompt assembly, citations",
+      "study_from": "LangChain RAG tutorial, LlamaIndex framework docs",
+      "links": [
+        {
+          "url": "https://docs.langchain.com/oss/python/langchain/rag",
+          "anchor": "LangChain RAG tutorial"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/",
+          "anchor": "LlamaIndex framework docs"
+        },
+        {
+          "url": "https://developers.llamaindex.ai/python/framework/",
+          "anchor": "LlamaIndex framework docs"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "13",
+      "topic": "Advanced RAG (overview)",
+      "study_from": "HyDE paper, Graph RAG survey",
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2212.10496",
+          "anchor": "HyDE paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2408.08921",
+          "anchor": "Graph RAG survey"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "14",
+      "topic": "RAG vs fine-tuning, data privacy",
+      "study_from": "NVIDIA: LLM customization techniques, OWASP LLM02: Sensitive information disclosure",
+      "links": [
+        {
+          "url": "https://resources.nvidia.com/en-us-ai-large-language-models/llm-customization-techniques",
+          "anchor": "NVIDIA: LLM customization techniques"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+          "anchor": "OWASP LLM02: Sensitive information disclosure"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+          "anchor": "OWASP LLM02: Sensitive information disclosure"
+        }
+      ]
+    },
+    {
+      "module": "Module II",
+      "module_title": "Retrieval-Augmented Generation",
+      "session": "15–16",
+      "topic": "RAG labs and evaluation review",
+      "study_from": "Re-run your notebooks, then read the Ragas metric definitions above and compare chunk sizes and retrieval modes",
+      "links": []
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "17",
+      "topic": "From LLMs to agents, ReAct",
+      "study_from": "HF Agents Course: start here, then Unit 1 (Introduction to Agents), ReAct paper, Anthropic: Building effective agents, Lilian Weng: LLM powered autonomous agents",
+      "links": [
+        {
+          "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+          "anchor": "HF Agents Course: start here, then Unit 1 (Introduction to Agents)"
+        },
+        {
+          "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+          "anchor": "HF Agents Course: start here, then Unit 1 (Introduction to Agents)"
+        },
+        {
+          "url": "https://arxiv.org/abs/2210.03629",
+          "anchor": "ReAct paper"
+        },
+        {
+          "url": "https://www.anthropic.com/research/building-effective-agents",
+          "anchor": "Anthropic: Building effective agents"
+        },
+        {
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent",
+          "anchor": "Lilian Weng: LLM powered autonomous agents"
+        },
+        {
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent",
+          "anchor": "Lilian Weng: LLM powered autonomous agents"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "18–19",
+      "topic": "Tool use and function calling, lab",
+      "study_from": "OpenAI function calling guide, smolagents guided tour",
+      "links": [
+        {
+          "url": "https://developers.openai.com/api/docs/guides/function-calling",
+          "anchor": "OpenAI function calling guide"
+        },
+        {
+          "url": "https://huggingface.co/docs/smolagents/en/guided_tour",
+          "anchor": "smolagents guided tour"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "20",
+      "topic": "Planning, reasoning, reflection",
+      "study_from": "Reflexion paper, ReAct paper, Lilian Weng: LLM powered autonomous agents",
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2303.11366",
+          "anchor": "Reflexion paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2210.03629",
+          "anchor": "ReAct paper"
+        },
+        {
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent",
+          "anchor": "Lilian Weng: LLM powered autonomous agents"
+        },
+        {
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent",
+          "anchor": "Lilian Weng: LLM powered autonomous agents"
+        },
+        {
+          "url": "https://lilianweng.github.io/posts/2023-06-23-agent",
+          "anchor": "Lilian Weng: LLM powered autonomous agents"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "21",
+      "topic": "Memory, state, LangGraph, CrewAI and AutoGen",
+      "study_from": "LangGraph overview, LangGraph persistence, LangGraph memory, CrewAI documentation",
+      "links": [
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "anchor": "LangGraph overview"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+          "anchor": "LangGraph persistence"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+          "anchor": "LangGraph persistence"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/memory",
+          "anchor": "LangGraph memory"
+        },
+        {
+          "url": "https://docs.crewai.com/",
+          "anchor": "CrewAI documentation"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "22",
+      "topic": "Model Context Protocol (MCP)",
+      "study_from": "MCP architecture overview, MCP learn section",
+      "links": [
+        {
+          "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+          "anchor": "MCP architecture overview"
+        },
+        {
+          "url": "https://modelcontextprotocol.io/docs/learn",
+          "anchor": "MCP learn section"
+        },
+        {
+          "url": "https://modelcontextprotocol.io/docs/learn",
+          "anchor": "MCP learn section"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "23",
+      "topic": "Multi-agent systems and orchestration",
+      "study_from": "HF Agents Course: frameworks unit, Anthropic: Building effective agents",
+      "links": [
+        {
+          "url": "https://huggingface.co/learn/agents-course",
+          "anchor": "HF Agents Course: frameworks unit"
+        },
+        {
+          "url": "https://www.anthropic.com/research/building-effective-agents",
+          "anchor": "Anthropic: Building effective agents"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "24",
+      "topic": "Agentic RAG",
+      "study_from": "LangGraph: Agentic RAG tutorial, HF Agents Course: Unit 3, agentic RAG",
+      "links": [
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/agentic-rag",
+          "anchor": "LangGraph: Agentic RAG tutorial"
+        },
+        {
+          "url": "https://huggingface.co/learn/agents-course",
+          "anchor": "HF Agents Course: Unit 3, agentic RAG"
+        },
+        {
+          "url": "https://huggingface.co/learn/agents-course",
+          "anchor": "HF Agents Course: Unit 3, agentic RAG"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "25",
+      "topic": "Agent evaluation, observability, LLMOps",
+      "study_from": "Langfuse: Observability and tracing, LangSmith observability, HF Agents Course: Bonus unit on observability and evaluation",
+      "links": [
+        {
+          "url": "https://langfuse.com/docs/tracing/overview",
+          "anchor": "Langfuse: Observability and tracing"
+        },
+        {
+          "url": "https://docs.langchain.com/langsmith/observability-tab",
+          "anchor": "LangSmith observability"
+        },
+        {
+          "url": "https://huggingface.co/learn/agents-course",
+          "anchor": "HF Agents Course: Bonus unit on observability and evaluation"
+        },
+        {
+          "url": "https://huggingface.co/learn/agents-course",
+          "anchor": "HF Agents Course: Bonus unit on observability and evaluation"
+        },
+        {
+          "url": "https://huggingface.co/learn/agents-course",
+          "anchor": "HF Agents Course: Bonus unit on observability and evaluation"
+        }
+      ]
+    },
+    {
+      "module": "Module III",
+      "module_title": "Agentic AI",
+      "session": "26",
+      "topic": "Agentic AI lab and review",
+      "study_from": "Re-trace your LangGraph agent and read the agentic RAG tutorial’s grade- then-rewrite loop",
+      "links": []
+    },
+    {
+      "module": "Module IV",
+      "module_title": "Security, guardrails and responsible AI",
+      "session": "27",
+      "topic": "LLM risks and attack types",
+      "study_from": "OWASP Top 10 for LLM Applications, LLM01 Prompt injection, LLM05 Improper output handling, LLM06 Excessive agency, LLM07 System prompt leakage, LLM08 Vector and embedding weaknesses",
+      "links": [
+        {
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "anchor": "OWASP Top 10 for LLM Applications"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+          "anchor": "LLM01 Prompt injection"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+          "anchor": "LLM01 Prompt injection"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/",
+          "anchor": "LLM05 Improper output handling"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/",
+          "anchor": "LLM05 Improper output handling"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+          "anchor": "LLM06 Excessive agency"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/",
+          "anchor": "LLM07 System prompt leakage"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm072025-system-prompt-leakage/",
+          "anchor": "LLM07 System prompt leakage"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/",
+          "anchor": "LLM08 Vector and embedding weaknesses"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/",
+          "anchor": "LLM08 Vector and embedding weaknesses"
+        }
+      ]
+    },
+    {
+      "module": "Module IV",
+      "module_title": "Security, guardrails and responsible AI",
+      "session": "28",
+      "topic": "Guardrails and responsible AI",
+      "study_from": "NVIDIA NeMo Guardrails docs, NIST AI Risk Management Framework, NIST AI RMF 1.0 (AI 100- 1, PDF), DPDP Act 2023, official text (PDF)",
+      "links": [
+        {
+          "url": "https://docs.nvidia.com/nemo-guardrails/",
+          "anchor": "NVIDIA NeMo Guardrails docs"
+        },
+        {
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "anchor": "NIST AI Risk Management Framework"
+        },
+        {
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "anchor": "NIST AI Risk Management Framework"
+        },
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+          "anchor": "NIST AI RMF 1.0 (AI 100-1, PDF)"
+        },
+        {
+          "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+          "anchor": "NIST AI RMF 1.0 (AI 100-1, PDF)"
+        },
+        {
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+          "anchor": "DPDP Act 2023, official text (PDF)"
+        }
+      ]
+    },
+    {
+      "module": "Module IV",
+      "module_title": "Security, guardrails and responsible AI",
+      "session": "29",
+      "topic": "Security and guardrails lab",
+      "study_from": "garak LLM vulnerability scanner, OWASP LLM03 Supply chain, LLM09 Misinformation",
+      "links": [
+        {
+          "url": "https://github.com/NVIDIA/garak",
+          "anchor": "garak LLM vulnerability scanner"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm032025-supply-chain/",
+          "anchor": "OWASP LLM03 Supply chain"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm032025-supply-chain/",
+          "anchor": "OWASP LLM03 Supply chain"
+        },
+        {
+          "url": "https://genai.owasp.org/llmrisk/llm092025-misinformation/",
+          "anchor": "LLM09 Misinformation"
+        }
+      ]
+    },
+    {
+      "module": "Module IV",
+      "module_title": "Security, guardrails and responsible AI",
+      "session": "30",
+      "topic": "Capstone and final review",
+      "study_from": "Revise all ten OWASP risks, then the LangGraph agentic RAG tutorial and the Ragas metrics from Module II",
+      "links": []
+    }
+  ],
+  "core_refs": [
+    {
+      "url": "https://huggingface.co/learn/llm-course",
+      "anchor": "Hugging Face LLM Course",
+      "modules": "I"
+    },
+    {
+      "url": "https://developers.llamaindex.ai/python/framework/",
+      "anchor": "LlamaIndex documentation",
+      "modules": "II"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/rag",
+      "anchor": "LangChain RAG tutorial",
+      "modules": "II III"
+    },
+    {
+      "url": "https://huggingface.co/learn/agents-course",
+      "anchor": "Hugging Face AI Agents Course",
+      "modules": "III"
+    },
+    {
+      "url": "https://genai.owasp.org/llm-top-10/",
+      "anchor": "OWASP Top 10 for LLM Applications",
+      "modules": "IV"
+    },
+    {
+      "url": "https://docs.ragas.io/",
+      "anchor": "Ragas documentation",
+      "modules": "II (CO5)"
+    }
+  ],
+  "other_links": [
+    {
+      "url": "https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/",
+      "anchor": "LLM02 Sensitive information disclosure",
+      "section": "Module IV extra reading"
+    },
+    {
+      "url": "https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/",
+      "anchor": "LLM04 Data and model poisoning",
+      "section": "Module IV extra reading"
+    },
+    {
+      "url": "https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/",
+      "anchor": "LLM10 Unbounded consumption",
+      "section": "Module IV extra reading"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.11401",
+      "anchor": "Lewis et al., Retrieval-Augmented Generation (2020)",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.03629",
+      "anchor": "Yao et al., ReAct (2022)",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "anchor": "Jurafsky and Martin, Speech and Language Processing, 3rd ed. draft",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "anchor": "NIST AI RMF 1.0",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://genai.owasp.org/llm-top-10/",
+      "anchor": "OWASP Top 10 for LLM Applications",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://github.com/facebookresearch/faiss/wiki",
+      "anchor": "FAISS wiki",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://huggingface.co/learn/llm-course/chapter2/4",
+      "anchor": "HF LLM Course: Tokenizers",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/",
+      "anchor": "official NCA-GENL page",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://www.promptingguide.ai/",
+      "anchor": "Prompt Engineering Guide",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "anchor": "Attention Is All You Need",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.09685",
+      "anchor": "LoRA",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://huggingface.co/blog/rlhf",
+      "anchor": "RLHF illustrated",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/ai-trust-center/trustworthy-ai/",
+      "anchor": "NVIDIA Trustworthy AI",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://ai.google/responsibility/responsible-ai-practices/",
+      "anchor": "Google Responsible AI Practices",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-09+V1",
+      "anchor": "NVIDIA DLI: Rapid Application Development With LLMs",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://huggingface.co/learn/agents-course",
+      "anchor": "HF AI Agents Course",
+      "section": "Prescribed papers, books and certification prep"
+    },
+    {
+      "url": "https://huggingface.co/learn/llm-course/chapter1/7",
+      "anchor": "Transformer models quiz",
+      "section": "Exam tips and self-testing"
+    },
+    {
+      "url": "https://huggingface.co/learn/llm-course/chapter2/9",
+      "anchor": "chapter 2 end-of-chapter quiz",
+      "section": "Exam tips and self-testing"
+    },
+    {
+      "url": "https://huggingface.co/learn/llm-course/chapter2/9",
+      "anchor": "chapter 2 end-of-chapter quiz",
+      "section": "Exam tips and self-testing"
+    }
+  ]
+}

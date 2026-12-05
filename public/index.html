@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SyllabiAI — Study Tutor</title>
+<meta name="description" content="A syllabus-grounded study tutor powered by Pydantic AI + RAG">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">S</span>
+    <div>
+      <h1>SyllabiAI</h1>
+      <p class="sub">syllabus-grounded study tutor · Pydantic AI + RAG</p>
+    </div>
+  </div>
+  <nav class="modes" role="tablist" aria-label="Mode">
+    <button role="tab" class="mode active" data-mode="ask" aria-selected="true">Ask</button>
+    <button role="tab" class="mode" data-mode="quiz" aria-selected="false">Quiz me</button>
+    <button role="tab" class="mode" data-mode="exam" aria-selected="false">Exam answer</button>
+  </nav>
+</header>
+
+<main id="thread" aria-live="polite">
+  <section class="welcome" id="welcome">
+    <h2>Revise <em>LLM, RAG &amp; Agentic AI</em> from the course's own reading list.</h2>
+    <p>Every answer is built only from the study guide and the free pages it links to. Each citation is a
+       word-for-word quote that the server checks against the retrieved text before you see it.
+       If the material doesn't cover something, SyllabiAI says so instead of guessing.</p>
+    <div class="modules" id="modules"></div>
+    <p class="try">Try one:</p>
+    <div class="chips" id="chips"></div>
+  </section>
+</main>
+
+<form id="composer" class="composer" autocomplete="off">
+  <label for="q" class="sr">Your question</label>
+  <textarea id="q" rows="1" maxlength="400" placeholder="Ask about any topic in the syllabus..."></textarea>
+  <div class="row">
+    <span class="hint" id="hint">Ask mode: a short answer with citations</span>
+    <span class="count" id="count">0/400</span>
+    <button type="submit" id="send">Ask</button>
+  </div>
+</form>
+
+<template id="loading-tpl">
+  <article class="msg bot loading"><div class="dots"><i></i><i></i><i></i></div>
+  <span>Searching the course material and checking citations...</span></article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

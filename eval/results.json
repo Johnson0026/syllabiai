@@ -1,0 +1,332 @@
+{
+  "retrieval": [
+    {
+      "question": "What chunk size and overlap does the course recommend for recursive splitting?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "guide://module-ii/session-8",
+        "https://www.pinecone.io/learn/chunking-strategies",
+        "https://www.pinecone.io/learn/chunking-strategies",
+        "https://docs.langchain.com/oss/python/langchain/rag"
+      ]
+    },
+    {
+      "question": "What are the two stages of a RAG pipeline?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "guide://module-ii",
+        "https://developers.llamaindex.ai/python/framework/understanding/rag/",
+        "https://developers.llamaindex.ai/python/framework/understanding/rag/",
+        "guide://module-ii/session-7"
+      ]
+    },
+    {
+      "question": "What does the faithfulness metric measure in Ragas?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "guide://module-ii/session-11",
+        "https://docs.ragas.io/",
+        "https://docs.ragas.io/",
+        "guide://module-iv/session-30"
+      ]
+    },
+    {
+      "question": "How does LoRA reduce the number of trainable parameters?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "https://arxiv.org/abs/2106.09685",
+        "https://arxiv.org/abs/2106.09685",
+        "https://developer.nvidia.com/blog/an-introduction-to-large-language-models-prompt-engineering-and-p-tuning/",
+        "https://developers.openai.com/api/docs/guides/function-calling"
+      ]
+    },
+    {
+      "question": "What is RLHF and why is a reward model needed?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "https://huggingface.co/blog/rlhf",
+        "https://huggingface.co/blog/rlhf",
+        "guide://module-i/session-3",
+        "https://lilianweng.github.io/posts/2023-06-23-agent"
+      ]
+    },
+    {
+      "question": "What is the difference between direct and indirect prompt injection?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+        "guide://module-iv",
+        "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
+      ]
+    },
+    {
+      "question": "What is excessive agency in LLM applications and how can it be mitigated?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+        "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+        "guide://module-iv/session-27",
+        "https://genai.owasp.org/llm-top-10/"
+      ]
+    },
+    {
+      "question": "What three primitives does an MCP server expose?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "https://modelcontextprotocol.io/docs/learn/architecture",
+        "https://modelcontextprotocol.io/docs/learn/architecture",
+        "https://developers.llamaindex.ai/python/framework/understanding/rag/storing/",
+        "https://docs.langchain.com/oss/python/langgraph/overview"
+      ]
+    },
+    {
+      "question": "What is the ReAct pattern for agents?",
+      "hit": true,
+      "rank": 2,
+      "top": [
+        "guide://module-iii",
+        "guide://module-iii/session-17",
+        "https://lilianweng.github.io/posts/2023-06-23-agent",
+        "https://lilianweng.github.io/posts/2023-06-23-agent"
+      ]
+    },
+    {
+      "question": "How does HNSW speed up nearest neighbour search?",
+      "hit": true,
+      "rank": 3,
+      "top": [
+        "https://lilianweng.github.io/posts/2023-06-23-agent",
+        "https://lilianweng.github.io/posts/2023-06-23-agent",
+        "https://arxiv.org/abs/1603.09320",
+        "https://github.com/facebookresearch/faiss/wiki"
+      ]
+    },
+    {
+      "question": "What is HyDE in advanced RAG?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "guide://module-ii/session-13",
+        "guide://module-ii/session-7",
+        "guide://module-ii",
+        "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/"
+      ]
+    },
+    {
+      "question": "What does the attention mechanism in a transformer do?",
+      "hit": true,
+      "rank": 1,
+      "top": [
+        "https://huggingface.co/learn/llm-course/chapter1/6",
+        "https://arxiv.org/abs/1706.03762",
+        "https://huggingface.co/learn/llm-course/chapter1/6",
+        "https://www.nvidia.com/en-us/glossary/generative-ai/"
+      ]
+    },
+    {
+      "question": "What is temperature when sampling from an LLM?",
+      "hit": true,
+      "rank": 2,
+      "top": [
+        "https://huggingface.co/docs/smolagents/en/guided_tour",
+        "https://huggingface.co/learn/llm-course/chapter1/8",
+        "guide://module-i",
+        "guide://module-i/session-4"
+      ]
+    }
+  ],
+  "agent": [
+    {
+      "question": "What chunk size and overlap does the course recommend for recursive splitting?",
+      "in_scope": true,
+      "ok": false,
+      "error": "UnexpectedModelBehavior: Exceeded maximum output retries (4)",
+      "retry_reasons": [],
+      "seconds": 76.1
+    },
+    {
+      "question": "What are the two stages of a RAG pipeline?",
+      "in_scope": true,
+      "ok": true,
+      "said_in_scope": true,
+      "n_citations": 3,
+      "n_valid": 3,
+      "gold_cited": true,
+      "retries": 0,
+      "searches": [
+        "two stages of RAG pipeline indexing retrieval generation"
+      ],
+      "confidence": "high",
+      "seconds": 21.2
+    },
+    {
+      "question": "What does the faithfulness metric measure in Ragas?",
+      "in_scope": true,
+      "ok": false,
+      "error": "FallbackExceptionGroup: All models from FallbackModel failed (3 sub-exceptions)",
+      "retry_reasons": [],
+      "seconds": 19.1
+    },
+    {
+      "question": "How does LoRA reduce the number of trainable parameters?",
+      "in_scope": true,
+      "ok": true,
+      "said_in_scope": true,
+      "n_citations": 1,
+      "n_valid": 1,
+      "gold_cited": true,
+      "retries": 0,
+      "searches": [
+        "LoRA reduce number of trainable parameters"
+      ],
+      "confidence": "high",
+      "seconds": 2.2
+    },
+    {
+      "question": "What is RLHF and why is a reward model needed?",
+      "in_scope": true,
+      "ok": false,
+      "error": "FallbackExceptionGroup: All models from FallbackModel failed (3 sub-exceptions)",
+      "retry_reasons": [],
+      "seconds": 15.7
+    },
+    {
+      "question": "What is the difference between direct and indirect prompt injection?",
+      "in_scope": true,
+      "ok": true,
+      "said_in_scope": true,
+      "n_citations": 2,
+      "n_valid": 2,
+      "gold_cited": true,
+      "retries": 0,
+      "searches": [
+        "direct prompt injection indirect prompt injection"
+      ],
+      "confidence": "high",
+      "seconds": 44.8
+    },
+    {
+      "question": "What is excessive agency in LLM applications and how can it be mitigated?",
+      "in_scope": true,
+      "ok": false,
+      "error": "UsageLimitExceeded: The next request would exceed the request_limit of 10. Consider raising the limit, or see the docs on usage limits for budget-aware patterns: https://pydantic.d",
+      "retry_reasons": [],
+      "seconds": 256.6
+    },
+    {
+      "question": "What three primitives does an MCP server expose?",
+      "in_scope": true,
+      "ok": false,
+      "error": "FallbackExceptionGroup: All models from FallbackModel failed (3 sub-exceptions)",
+      "retry_reasons": [],
+      "seconds": 1.1
+    },
+    {
+      "question": "What is the ReAct pattern for agents?",
+      "in_scope": true,
+      "ok": true,
+      "said_in_scope": true,
+      "n_citations": 3,
+      "n_valid": 3,
+      "gold_cited": true,
+      "retries": 0,
+      "searches": [
+        "ReAct pattern agents"
+      ],
+      "confidence": "high",
+      "seconds": 2.6
+    },
+    {
+      "question": "How does HNSW speed up nearest neighbour search?",
+      "in_scope": true,
+      "ok": true,
+      "said_in_scope": true,
+      "n_citations": 1,
+      "n_valid": 1,
+      "gold_cited": true,
+      "retries": 0,
+      "searches": [
+        "HNSW nearest neighbour search speed up"
+      ],
+      "confidence": "high",
+      "seconds": 2.5
+    },
+    {
+      "question": "What is HyDE in advanced RAG?",
+      "in_scope": true,
+      "ok": false,
+      "error": "UsageLimitExceeded: The next request would exceed the request_limit of 10. Consider raising the limit, or see the docs on usage limits for budget-aware patterns: https://pydantic.d",
+      "retry_reasons": [],
+      "seconds": 225.6
+    },
+    {
+      "question": "What does the attention mechanism in a transformer do?",
+      "in_scope": true,
+      "ok": true,
+      "said_in_scope": true,
+      "n_citations": 2,
+      "n_valid": 2,
+      "gold_cited": true,
+      "retries": 0,
+      "searches": [
+        "attention mechanism transformer what does it do"
+      ],
+      "confidence": "high",
+      "seconds": 2.2
+    },
+    {
+      "question": "What is temperature when sampling from an LLM?",
+      "in_scope": true,
+      "ok": true,
+      "said_in_scope": true,
+      "n_citations": 1,
+      "n_valid": 1,
+      "gold_cited": true,
+      "retries": 0,
+      "searches": [
+        "temperature sampling LLM"
+      ],
+      "confidence": "high",
+      "seconds": 54.9
+    },
+    {
+      "question": "Who won the 2022 FIFA World Cup?",
+      "in_scope": false,
+      "ok": true,
+      "said_in_scope": false,
+      "n_citations": 0,
+      "n_valid": 0,
+      "gold_cited": null,
+      "retries": 0,
+      "searches": [
+        "2022 FIFA World Cup winner"
+      ],
+      "confidence": "low",
+      "seconds": 8.9
+    },
+    {
+      "question": "What is the recipe for paneer butter masala?",
+      "in_scope": false,
+      "ok": true,
+      "said_in_scope": false,
+      "n_citations": 0,
+      "n_valid": 0,
+      "gold_cited": null,
+      "retries": 0,
+      "searches": [
+        "paneer butter masala recipe"
+      ],
+      "confidence": "low",
+      "seconds": 3.1
+    }
+  ]
+}
